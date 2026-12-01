@@ -69,6 +69,7 @@ This repository is continuously updated as I solve more LeetCode problems.
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/1672-richest-customer-wealth) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3731-find-missing-elements](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/3731-find-missing-elements) |
@@ -284,6 +285,7 @@ This repository is continuously updated as I solve more LeetCode problems.
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0064-minimum-path-sum) |
+| [1672-richest-customer-wealth](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/1672-richest-customer-wealth) |
 ## Trie
 |  |
 | ------- |
