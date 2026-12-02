@@ -2,7 +2,11 @@ class Solution {
     public List<Integer> selfDividingNumbers(int left, int right) {
         List<Integer> list = new ArrayList<>();
            for(int i = left;i<=right;i++){
-            int x = i;
+            if(i<10){
+                list.add(i);
+            }
+           else{
+             int x = i;
             boolean found = false;
             while(x>0){
                 int rem = x % 10;
@@ -15,6 +19,7 @@ class Solution {
             if(!found){
                 list.add(i);
             }
+           }
            }
            return list;
     }
