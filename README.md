@@ -226,6 +226,7 @@ This repository is continuously updated as I solve more LeetCode problems.
 | [0172-factorial-trailing-zeroes](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0204-count-primes) |
 | [0728-self-dividing-numbers](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0728-self-dividing-numbers) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/1486-xor-operation-in-an-array) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
