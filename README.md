@@ -43,6 +43,7 @@ This repository is continuously updated as I solve more LeetCode problems.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -117,6 +118,7 @@ This repository is continuously updated as I solve more LeetCode problems.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0139-word-break) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0345-reverse-vowels-of-a-string) |
@@ -295,6 +297,7 @@ This repository is continuously updated as I solve more LeetCode problems.
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/Meiyappan-04/Leetcode-problems/tree/master/0139-word-break) |
 ## Memoization
 |  |
